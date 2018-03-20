@@ -1,10 +1,12 @@
 # Current tasks
 
-This is the list of tasks and descriptions:
+### Gulp Tasks
+
 
 ```bash
 $ gulp -T
 ```
+
 ```
  Requiring external module babel-register
  Tasks for ~\Garnj\gulpfile.babel.js
@@ -78,4 +80,27 @@ $ gulp -T
        └── WatchF
 ```
 
-Every task can be called by itself and should work without any issues
+Every task can be called by itself using:
+
+    gulp <taskname>
+
+###  Ruby Tasks
+
+This two task help you create post and pages:
+
+  ```ruby
+  rake post
+  ```
+
+&
+
+  ```ruby
+  rake page
+  ```
+
+This task will ask for the post ***front matter***:
+
+  - ***Name***
+  -  ***Post*** or ***Page excerpt***
+  -  ***Tags***
+  -  ***Layout***
