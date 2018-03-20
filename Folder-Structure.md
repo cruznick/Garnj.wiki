@@ -37,7 +37,6 @@ Garnj/
 |   |
 |   +---_assets/
 |   |   +---img/
-|   |   |       octocat-de-los-muertos.jpg
 |   |   |
 |   |   +---js/
 |   |   |   |   app.js
