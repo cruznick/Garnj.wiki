@@ -6,7 +6,7 @@
     - [Yarn](https://yarnpkg.com/lang/en/docs/install/)
     - [Ruby 2.5.0](https://www.ruby-lang.org/en/news/2017/12/25/ruby-2-5-0-released/) & [Bundler](http://bundler.io) (*__Installation is Os Dependant__*)
 
-2. Then download the latest release from [here](/releases)
+2. Then download the latest release from [here](../../releases/latest)
 
 3. CD into the folder:
 
@@ -32,4 +32,4 @@
     gulp
     ```
 
-> From step 4 you can use any of the [tasks](/Tasks.md) to create new pages post or to create a local preview.
+> From step 4 you can use any of the [[Tasks]] to create new pages post or to create a local preview.
